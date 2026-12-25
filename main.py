@@ -6,6 +6,8 @@ not burning the token budget in a silent retry loop.
 """
 import os
 
+# Revised after a local run: the 429 retry-loop detail is the
+# true agent failure a tired boss would recognise; kept it last.
 TEXT = (
     "I won't invent an API endpoint to please you, and when I hit "
     "a 429 I back off instead of burning your token budget in a "
